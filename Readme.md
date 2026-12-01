@@ -65,6 +65,8 @@ Tools that run entirely client-side - nothing you paste gets uploaded anywhere.
 
 ## Starter Kits & Boilerplates
 
+- [Zelo](https://github.com/JinPen-G/Zelo) - Free MIT-licensed NestJS and React SaaS foundation with multi-tenancy, role permissions, subscriptions, and pluggable business cores.
+
 - [Shipindays](https://shipindays.nikhilsai.in) - Open-source Next.js SaaS starter CLI with a base + blocks pattern, so you scaffold only the pieces you need (auth, billing, etc) instead of a monolithic template.
 - [create-t3-app](https://create.t3.gg) - Typed, minimal Next.js starter combining tRPC, Prisma, NextAuth, and Tailwind.
 - [SaaS Starter (Vercel)](https://github.com/nextjs/saas-starter) - Official Vercel/Next.js SaaS starter with auth, Stripe billing, and dashboard boilerplate.
