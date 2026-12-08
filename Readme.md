@@ -106,6 +106,7 @@ Tools that run entirely client-side - nothing you paste gets uploaded anywhere.
 
 - [Cloudflare](https://www.cloudflare.com) - Free DNS, CDN, and basic DDoS protection for any domain.
 - [Namecheap](https://www.namecheap.com) - Not free, but frequently cheapest for `.com`/`.org` registration - mentioned since domain cost is the one thing on this list you can't avoid entirely.
+- [runs-at.dev](https://runs-at.dev/) - Free subdomains for developers who sign in with GitHub, with DNS records tracked in a public registry.
 
 ## AI / LLM Dev Tools
 
