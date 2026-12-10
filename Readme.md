@@ -54,6 +54,7 @@ Tools that run entirely client-side - nothing you paste gets uploaded anywhere.
 - [JSON Crack](https://jsoncrack.com) - Visualize JSON/YAML data as an interactive graph.
 - [Excalidraw](https://excalidraw.com) - Free, open-source virtual whiteboard for sketching diagrams with a hand-drawn feel.
 - [tldraw](https://www.tldraw.com) - Infinite canvas whiteboard, good for quick architecture sketches.
+- [OmniMice](https://omnimice.com/) - 30 free browser tools including local Parquet DuckDB SQL viewer, EXIF/PDF metadata stripper, CSV import cleaner, and LLM token cost calculator.
 
 ## Backend / API Infrastructure
 
