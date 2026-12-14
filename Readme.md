@@ -52,6 +52,7 @@ Tools that run entirely client-side - nothing you paste gets uploaded anywhere.
 - [DevDocs](https://devdocs.io) - Fast, searchable API documentation for dozens of languages and frameworks in one place.
 - [Regex101](https://regex101.com) - Regex tester and debugger with a detailed explanation panel for each pattern.
 - [JSON Crack](https://jsoncrack.com) - Visualize JSON/YAML data as an interactive graph.
+- [Qilivo JSON Lines to JSON](https://qilivo.com/en/structured-data/jsonl/) — Convert JSON Lines to an array in the browser for free while preserving large integer literals.
 - [Excalidraw](https://excalidraw.com) - Free, open-source virtual whiteboard for sketching diagrams with a hand-drawn feel.
 - [tldraw](https://www.tldraw.com) - Infinite canvas whiteboard, good for quick architecture sketches.
 
