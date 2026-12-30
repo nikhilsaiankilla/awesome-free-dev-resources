@@ -87,6 +87,7 @@ Tools that run entirely client-side - nothing you paste gets uploaded anywhere.
 - [GitHub Actions](https://github.com/features/actions) - Free CI/CD minutes for public repos, generous free tier for private ones too.
 - [CircleCI](https://circleci.com) - Free tier of build credits per month.
 - Vercel - Automatic CI/CD and preview deployments included with hosting, no separate setup needed.
+- [Zipline](https://zipline.fast) - Linux runners for GitHub Actions, free for 12,000 vCPU-minutes per month, no card needed.
 
 ## Design & Assets
 
